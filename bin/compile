@@ -25,7 +25,7 @@ source $BP_DIR/lib/stdlib.sh
 
 install_sfdx_cli() {
   log "Downloading Salesforce CLI tarball ..."
-  mkdir sfdx && curl --silent --location "https://developer.salesforce.com/media/salesforce-cli/sf/channels/stable/sf-linux-x64.tar.xz" | tar xJ -C sfdx --strip-components 1
+  mkdir sfdx && curl --silent --location "https://github.com/salesforcecli/cli/releases/download/2.112.6/sf-v2.112.6-a2963fb-linux-x64.tar.xz" | tar xJ -C sfdx --strip-components 1
 
   log "Copying Salesforce CLI binary ..."
 
